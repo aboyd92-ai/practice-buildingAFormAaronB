@@ -1,0 +1,57 @@
+<form action="/submit" method=""post">
+<label for="username">Username:</label>
+<input type="text" id="username" name="username" required>
+<input type="submit" value="Submit">
+</form>
+
+<label for="email">Email:</label>
+<input type="email" id="email" name="email" required placeholder="example@gmail.com">
+
+<label for="password">Password:</label>
+<input type="password" id="password" name="password" required maxlength="20" minlength="8">
+</label>
+
+<label for="feedback">Feedback:</label>
+<select id="feedback" name="feedback">
+    <option value="Hall of Fame tier">Hall of Fame tier</option>
+    <option value="Great">Great</option>
+    <option value="Good">Good</option>
+    <option value="Needs Improvement">Needs Improvement</option>
+</select>
+
+<fieldset>
+    <legend>Preferred Contact Method:</legend>
+<label for="email">
+<input type="radio" id="email" name="contact" value="email">
+Email
+</label>
+<label for="phone">
+    <input type="radio" id="phone" name="contact" value="phone">
+    Phone
+    </label>
+    <label for="mail">
+        <input type="radio" id="mail" name="contact" value="mail">
+        Mail    
+    </label>
+</fieldset>
+<fieldset>
+    <legend>Additional Areas of Interest:</legend>
+    <label for="coding">
+        <input type="checkbox" id="coding" name="Interests" value="coding">
+        Coding
+    </label>
+    <label for="Data Science">
+        <input type="checkbox" id="Data Science" name="Interests" value="Data Science">
+        Data Science
+    </label>
+    <label for="Cybersecurity">
+        <input type="checkbox" id="Cybersecurity" name="Interests" value="Cybersecurity">
+        Cybersecurity
+    </label>
+</fieldset>
+
+<label for="message">Message</label>
+<textarea id="message" name="message" rows="5" cols="30" placeholder="Enter any comments here"></textarea>
+
+<input type="submit" value="Let's Go!">
+</form>
